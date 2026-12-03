@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://kansai.hyakumonogatari.ao.hime.boo/en/feed.xml</id>
+  <title>One Hundred Tales of Kansai – The Blue Princess</title>
+  <subtitle>One hundred first-person tales, between kaidan and kōan: a night of Hyakumonogatari Kaidankai in a small temple of Namba, Osaka, among a hundred ōgi players.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://kansai.hyakumonogatari.ao.hime.boo/en/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="en" href="https://kansai.hyakumonogatari.ao.hime.boo/en/"/>
+  <updated>2026-11-26T00:00:00+09:00</updated>
+  <author>
+    <name>Cyril Veltin</name>
+    <uri>https://cyrilvelt.in/</uri>
+  </author>
+  <rights>© Cyril Veltin · CC BY-NC-SA 4.0</rights>
+  <icon>https://kansai.hyakumonogatari.ao.hime.boo/favicon/favicon-96x96.png</icon>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/57/</id>
+    <title>Chapter 57 – The Game That Was Waiting for Me</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/57/"/>
+    <published>2026-11-07T00:00:00+09:00</published>
+    <updated>2026-11-15T00:00:00+09:00</updated>
+    <summary>The Game That Was Waiting for Me — tale 57 of One Hundred Tales of Kansai, told by Cyril (Hommachi). I first saw it about ten years ago. Long before I knew…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/96/</id>
+    <title>Chapter 96 – Still Playing</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/96/"/>
+    <published>2025-12-28T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>Still Playing — tale 96 of One Hundred Tales of Kansai, told by Sachiko (Shinsaibashi). This story took place last summer. During the heat wave. Back then, I…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/88/</id>
+    <title>Chapter 88 – The Enlightened One</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/88/"/>
+    <published>2025-08-07T00:00:00+09:00</published>
+    <updated>2025-10-03T00:00:00+09:00</updated>
+    <summary>The Enlightened One — tale 88 of One Hundred Tales of Kansai, told by Takeru (Namba). I&apos;m a former trader. I thought I could win it all. Day after day I…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/1/</id>
+    <title>Chapter 1 – Face to Face</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://kansai.hyakumonogatari.ao.hime.boo/en/one-hundred-tales-of-kansai/1/"/>
+    <published>2025-08-07T00:00:00+09:00</published>
+    <updated>2026-11-16T00:00:00+09:00</updated>
+    <summary>Face to Face — tale 1 of One Hundred Tales of Kansai, told by Kim Soo-jin (Tsuruhashi). You all know this torreya wood. And that dull knock when you set a…</summary>
+  </entry>
+</feed>
+

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <id>https://kansai.hyakumonogatari.ao.hime.boo/ja/feed.xml</id>
+  <title>関西百物語〜青姫〜</title>
+  <subtitle>大阪・難波の小さな寺に、百人の王棋（おうぎ）愛好家が集う夜。百物語怪談会で語られる、一人称の怪談百話。</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://kansai.hyakumonogatari.ao.hime.boo/ja/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="ja" href="https://kansai.hyakumonogatari.ao.hime.boo/ja/"/>
+  <updated>2026-11-26T00:00:00+09:00</updated>
+  <author>
+    <name>Cyril Veltin</name>
+    <uri>https://cyrilvelt.in/</uri>
+  </author>
+  <rights>© Cyril Veltin · CC BY-NC-SA 4.0</rights>
+  <icon>https://kansai.hyakumonogatari.ao.hime.boo/favicon/favicon-96x96.png</icon>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/ja/kansai-hyakumonogatari/57/</id>
+    <title>第57話 – 私を待っていたゲーム</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://kansai.hyakumonogatari.ao.hime.boo/ja/kansai-hyakumonogatari/57/"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>「私を待っていたゲーム」——『関西百物語』第57話。語り手：シリル（本町）。 初めて見たんは、十年ほど前のことです。その名前を知る、ずっと前ですわ。当時は、本町の会社で働いてました。 十月の晩でした。ぬくい日ぃで、二十…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/ja/kansai-hyakumonogatari/1/</id>
+    <title>第1話 – 差し向かい</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://kansai.hyakumonogatari.ao.hime.boo/ja/kansai-hyakumonogatari/1/"/>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-11-16T00:00:00+09:00</updated>
+    <summary>「差し向かい」——『関西百物語』第1話。語り手：キム・スジン（鶴橋）。 皆さん、この榧の木はよくご存じですね。それから、駒を置いたときの、あの乾いた音も。 うちでは、違う音がしました。両親は店の奥で、チャンギを指してい…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/ja/kansai-hyakumonogatari/96/</id>
+    <title>第96話 – 永遠の一局</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://kansai.hyakumonogatari.ao.hime.boo/ja/kansai-hyakumonogatari/96/"/>
+    <published>2025-12-28T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>「永遠の一局」——『関西百物語』第96話。語り手：幸子（心斎橋）。 この話は、去年の夏のことです。猛暑のさなかでした。 当時、私は心斎橋のネットカフェで昼間のシフトに入っていました。商店街の、四階にある店です。地下鉄の…</summary>
+  </entry>
+</feed>
+

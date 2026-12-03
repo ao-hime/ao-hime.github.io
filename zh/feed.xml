@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
+  <id>https://kansai.hyakumonogatari.ao.hime.boo/zh/feed.xml</id>
+  <title>關西百物語：青姬</title>
+  <subtitle>一百個以第一人稱講述的故事，介於怪談與公案之間：大阪難波一座小寺院裡的百物語怪談會之夜，一百位日本王棋愛好者齊聚一堂。</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://kansai.hyakumonogatari.ao.hime.boo/zh/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://kansai.hyakumonogatari.ao.hime.boo/zh/"/>
+  <updated>2026-11-26T00:00:00+09:00</updated>
+  <author>
+    <name>Cyril Veltin</name>
+    <uri>https://cyrilvelt.in/</uri>
+  </author>
+  <rights>© Cyril Veltin · CC BY-NC-SA 4.0</rights>
+  <icon>https://kansai.hyakumonogatari.ao.hime.boo/favicon/favicon-96x96.png</icon>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/zh/guanxi-baiwuyu/96/</id>
+    <title>第96話 – 永恆之局</title>
+    <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://kansai.hyakumonogatari.ao.hime.boo/zh/guanxi-baiwuyu/96/"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>《永恆之局》——《關西百物語》第96話。敘述者：幸子（心齋橋）。 這件事發生在去年夏天。正是熱浪來襲的時候。 那時候，我在心齋橋的一家網咖上日班，就是商店街四樓的那一家。地鐵北出口對面，知道的人就知道。 常客當中有一位…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/zh/guanxi-baiwuyu/57/</id>
+    <title>第57話 – 等著我的棋</title>
+    <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://kansai.hyakumonogatari.ao.hime.boo/zh/guanxi-baiwuyu/57/"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>《等著我的棋》——《關西百物語》第57話。敘述者：西里爾（本町）。 第一次看見，是在十年前左右。遠在知道那個名字之前。那時我在本町一帶的一家公司上班。 那是十月的一個晚上。天氣溫和，大概二十度。鐘敲了晚上七點，我收拾好…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/zh/guanxi-baiwuyu/1/</id>
+    <title>第1話 – 面對面</title>
+    <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://kansai.hyakumonogatari.ao.hime.boo/zh/guanxi-baiwuyu/1/"/>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>《面對面》——《關西百物語》第1話。敘述者：金秀珍（鶴橋）。 你們都認識這種榧木。還有放下棋子時，那一聲悶響。 在我父母那裡，聲音可不一樣。他們在店鋪的後屋下韓國象棋，用的是圍棋盤的背面，那種能折起來的棋盤。棋子很大…</summary>
+  </entry>
+</feed>
+

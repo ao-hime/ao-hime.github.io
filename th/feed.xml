@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="th">
+  <id>https://kansai.hyakumonogatari.ao.hime.boo/th/feed.xml</id>
+  <title>ตำนานร้อยเรื่องแห่งคันไซ – เจ้าหญิงฟ้า</title>
+  <subtitle>เรื่องเล่าร้อยเรื่องในมุมมองบุคคลที่หนึ่ง ระหว่างไคดังกับโคอัน: ค่ำคืนแห่งเฮียคุโมโนงาตาริไคดังไคในวัดเล็ก ๆ ที่นัมบะ โอซากา ท่ามกลางนักเล่นหมากราชาร้อยคน</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://kansai.hyakumonogatari.ao.hime.boo/th/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="th" href="https://kansai.hyakumonogatari.ao.hime.boo/th/"/>
+  <updated>2026-11-26T00:00:00+09:00</updated>
+  <author>
+    <name>Cyril Veltin</name>
+    <uri>https://cyrilvelt.in/</uri>
+  </author>
+  <rights>© Cyril Veltin · CC BY-NC-SA 4.0</rights>
+  <icon>https://kansai.hyakumonogatari.ao.hime.boo/favicon/favicon-96x96.png</icon>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/57/</id>
+    <title>บทที่ 57 – เกมที่รอผมอยู่</title>
+    <link rel="alternate" type="text/html" hreflang="th" href="https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/57/"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>เกมที่รอผมอยู่ — เรื่องที่ 57 จาก ตำนานร้อยเรื่องแห่งคันไซ เล่าโดย ซีริล (ฮมมาจิ) ผมเห็นครั้งแรกเมื่อราวสิบปีก่อน นานก่อนที่จะรู้จักชื่อนั้น…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/1/</id>
+    <title>บทที่ 1 – เผชิญหน้า</title>
+    <link rel="alternate" type="text/html" hreflang="th" href="https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/1/"/>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-11-16T00:00:00+09:00</updated>
+    <summary>เผชิญหน้า — เรื่องที่ 1 จาก ตำนานร้อยเรื่องแห่งคันไซ เล่าโดย Kim Soo-jin (Tsuruhashi) ทุกท่านคงรู้จักไม้คายะนี้ดี และเสียงกระทบทึบๆ ตอนวางหมากลงไป…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/96/</id>
+    <title>บทที่ 96 – เกมชั่วนิรันดร์</title>
+    <link rel="alternate" type="text/html" hreflang="th" href="https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/96/"/>
+    <published>2025-12-28T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <summary>เกมชั่วนิรันดร์ — เรื่องที่ 96 จาก ตำนานร้อยเรื่องแห่งคันไซ เล่าโดย ซาจิโกะ (ชินไซบาชิ) เรื่องนี้เกิดขึ้นเมื่อฤดูร้อนปีที่แล้ว ช่วงคลื่นความร้อน…</summary>
+  </entry>
+  <entry>
+    <id>https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/42/</id>
+    <title>บทที่ 42 – ความเท่าเทียมที่เปลือยเปล่า</title>
+    <link rel="alternate" type="text/html" hreflang="th" href="https://kansai.hyakumonogatari.ao.hime.boo/th/tamnan-roi-rueang-kansai/42/"/>
+    <published>2025-10-02T00:00:00+09:00</published>
+    <updated>2025-10-09T00:00:00+09:00</updated>
+    <summary>ความเท่าเทียมที่เปลือยเปล่า — เรื่องที่ 42 จาก ตำนานร้อยเรื่องแห่งคันไซ เล่าโดย Satoshi (Nishinari) ที่เซ็นโตะใกล้สวนเทนกะจายะ…</summary>
+  </entry>
+</feed>
+

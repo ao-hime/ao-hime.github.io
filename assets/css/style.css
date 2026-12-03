@@ -458,6 +458,7 @@ li[value] a {
 
 li[value] small {
   display: block;
+  color: var(--muted);
   font-family: var(--sans);
   font-size: 0.8125rem;
   font-style: normal;
@@ -506,6 +507,19 @@ main > nav a small {
   margin-inline: 0;                /* l'image de couverture reste à la largeur du texte */
 }
 
+/* Accueil : un bloc par langue (le livre, sa présentation, ses derniers récits, son sommaire). */
+.home section {
+  margin-block-start: 3rem;
+}
+
+.home section h2 {
+  font-size: 1.25rem;
+}
+
+.home section p {
+  margin-block: 0.5rem;
+}
+
 /* 5. Ornements (/assets/img/) -------------------------------------------------
    Décors purement visuels, posés en CSS : rien à décrire dans le HTML.
    Le lampion et les bougies sont des croquis à l'encre (WebP à fond transparent,
@@ -538,7 +552,8 @@ main > nav a small {
   background-image: url("/assets/img/candle-out.webp");
 }
 
-/* Pièce d'ōgi devant les titres de section du sommaire. */
+/* Pièce d'ōgi devant les titres de rubrique du sommaire (page du sommaire, page du livre). */
+.index article h2::before,
 .toc article h2::before {
   content: "";
   display: inline-block;
@@ -584,6 +599,7 @@ main > nav a small {
 
 @media (forced-colors: active) {
   body > header::before,
+  .index article h2::before,
   .toc article h2::before {
     background: CanvasText;
   }
